@@ -1,0 +1,16 @@
+## 4/11 - 2019
+* Lecture Applied Bioinformatics -- Introduction to the course 
+* Meet and greet with group members and initial discussion about the project 
+* Mail to Adam and Johan   
+
+## 5/11 - 2019
+* Article reading "Goodbye reference, hello genome graphs" 
+
+## 6/11 - 2019
+* First meeting with Johan about the project
+* Meeting with group members -- Start on the project plan
+* Lecture Applied Bioinformatics
+
+## 7/11 - 2019
+
+
