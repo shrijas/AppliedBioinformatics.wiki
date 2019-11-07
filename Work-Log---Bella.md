@@ -1,15 +1,15 @@
 ## 7/11 - 2019
 
 ## 6/11 - 2019
-Read articles - 1.5h
-Meeting with Johan - 0.5h
-Group meeting (get to know each other, start on project plan) - 2h
-Lecture - 2h
+Read articles - 1.5h  
+Meeting with Johan - 0.5h  
+Group meeting (get to know each other, start on project plan) - 2h  
+Lecture - 2h  
 
 ## 5/11 - 2019
-Planed projet (organized the drive, made templates, meeting protocols) - ~3.5h
-Read articles - 0.5h
+Planed projet (organized the drive, made templates, meeting protocols) - ~3.5h  
+Read articles - 0.5h  
 
 ## 4/11 - 2019
-Introduction lecture - 2h
-Emailed project client and set up meeting - ~2h
+Introduction lecture - 2h  
+Emailed project client and set up meeting - ~2h  
