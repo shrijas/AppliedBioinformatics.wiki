@@ -12,5 +12,7 @@
 * Lecture Applied Bioinformatics
 
 ## 7/11 - 2019
-
+* Start writing worklog
+* Mail jan and set up a meeting
+* Work on the project plan
 
