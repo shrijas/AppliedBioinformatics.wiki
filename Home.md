@@ -1,4 +1,4 @@
-Welcome to the Applied Bioinformatics wiki!
+### Welcome to the Applied Bioinformatics wiki!
 <br>
 Email ID: Shrija.Srinivasan.0481@student.uu.se
 
