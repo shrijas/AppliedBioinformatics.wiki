@@ -1,4 +1,6 @@
 ## 7/11 - 2019
+Writing the project plan - ~5h
+Emailed Jan to plan meeting for next week.
 
 ## 6/11 - 2019
 Read articles - 1.5h  
