@@ -1,5 +1,7 @@
 ### 8/11 - 2019
 Finished the project plan - ~2h
+Emailed the project plan to the client.
+Gave feedback to group 4 - ~1.5h
 
 ### 7/11 - 2019
 Writing the project plan - ~5h
