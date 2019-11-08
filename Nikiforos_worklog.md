@@ -15,4 +15,11 @@
 * Start writing worklog
 * Mail jan and set up a meeting
 * Work on the project plan
+* Write Abstract ans Background section of the project plan
+
+## 8/11 - 2019
+* Meeting with group members
+* Final touches and corrections on project plan
+* Feedback on other project plans
+
 
