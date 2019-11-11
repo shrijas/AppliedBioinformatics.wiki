@@ -1,5 +1,6 @@
 ### 11/11 - 2019
 Read the feedback. Made presentation slides and divided the presentation. Had a short group meeting. - 3h  
+Project plan presentation - 3h  
 
 ### 8/11 - 2019
 Finished the project plan - ~2h  
