@@ -22,4 +22,7 @@
 * Final touches and corrections on project plan
 * Feedback on other project plans
 
-
+## 9/11 - 2019
+* Meeting with group members
+* Preparation of project presentation 
+* Project Presentation
