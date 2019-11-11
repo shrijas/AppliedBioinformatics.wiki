@@ -4,3 +4,5 @@
 |  5th Nov  | Read the papers Relevant to topic and understanding of the subject    | 5-6hrs | Done    |
 |  6th Nov  | Meeting with the client and discussing the requirements + Lecture     | 5-6hrs | Assigned |
 |  7th Nov  | Working with the Project Plan                                         | 8hrs  | Done     |
+|  8th Nov  | Submitting the Project Plan and Giving Feedback to other groups       | 8hrs   | Done    |
+|  11th Nov | Project Plan Presentation and Discussion about meeting with Client and Supervisor tomorrow  | 6 hrs  | Done  |
