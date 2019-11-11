@@ -26,3 +26,6 @@
 * Meeting with group members
 * Preparation of project presentation 
 * Project Presentation
+* Preparing questions for meeting with client
+* Login in Uppmax and creation of group directory
+* Discussion about next steps 
