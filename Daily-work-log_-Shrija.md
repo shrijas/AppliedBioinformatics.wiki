@@ -6,3 +6,4 @@
 |  7th Nov  | Working with the Project Plan                                         | 8hrs  | Done     |
 |  8th Nov  | Submitting the Project Plan and Giving Feedback to other groups       | 8hrs   | Done    |
 |  11th Nov | Project Plan Presentation and Discussion about meeting with Client and Supervisor tomorrow  | 6 hrs  | Done  |
+|  12th Nov | Project Plan Revision and Discussion with Client and Supervisor along with updates   | 6hrs  | Done  |
