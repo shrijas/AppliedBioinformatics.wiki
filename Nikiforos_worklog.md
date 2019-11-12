@@ -22,10 +22,17 @@
 * Final touches and corrections on project plan
 * Feedback on other project plans
 
-## 9/11 - 2019
+## 11/11 - 2019
 * Meeting with group members
 * Preparation of project presentation 
 * Project Presentation
 * Preparing questions for meeting with client
 * Login in Uppmax and creation of group directory
 * Discussion about next steps 
+
+## 12/11 - 2019
+* Meeting with Adam Ameur & Johan Dahlberg 
+* Meeting with group members
+* Discussion about the comments and suggestions the client made
+* Preparation of final version of project plan
+* Meeting with supervisor 
