@@ -1,3 +1,6 @@
+### 13/11 - 2019
+Read about the pipeline, Sarek, that they use at NGI. Read the article about HISAT2 - 3h  
+
 ### 12/11 - 2019
 Prepared meeting and read articles - 2h  
 Metting with client - ~40min  
