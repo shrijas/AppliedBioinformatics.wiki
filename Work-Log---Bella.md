@@ -1,3 +1,9 @@
+### 12/11 - 2019
+Prepared meeting and read articles - 2h  
+Metting with client - ~40min  
+Revised project plan - ~3h
+Meeting with Jan - 10min  
+
 ### 11/11 - 2019
 Read the feedback. Made presentation slides and divided the presentation. Had a short group meeting. - 3h  
 Project plan presentation - 3h  
