@@ -1,3 +1,9 @@
+## 15/11 - 2019
+
+
+### 14/11 - 2019
+Read some papers, but did not do much do to not feeling well.
+
 ### 13/11 - 2019
 Read about the pipeline, Sarek, that they use at NGI. Read the article about HISAT2 - 3h  
 
