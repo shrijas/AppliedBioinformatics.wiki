@@ -7,3 +7,5 @@
 |  8th Nov  | Submitting the Project Plan and Giving Feedback to other groups       | 8hrs   | Done    |
 |  11th Nov | Project Plan Presentation and Discussion about meeting with Client and Supervisor tomorrow  | 6 hrs  | Done  |
 |  12th Nov | Project Plan Revision and Discussion with Client and Supervisor along with updates   | 6hrs  | Done  |
+|  13th Nov | Reading more on HISAT2 paper, reading on singularity, searching for pipeline  | 8hrs  | Done  |
+|  14th Nov | Downloading the dataset, looking for suitable pipeline on HISAT2 as it's not clear on the paper, checked for Uppmax availability, reading on other papers and comparing the methods   | 8hrs | Done  |
