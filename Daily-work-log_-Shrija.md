@@ -9,4 +9,4 @@
 |  12th Nov | Project Plan Revision and Discussion with Client and Supervisor along with updates   | 6hrs  | Done  |
 |  13th Nov | Reading more on HISAT2 paper, reading on singularity, searching for pipeline  | 8hrs  | Done  |
 |  14th Nov | Downloading the dataset, looking for suitable pipeline on HISAT2 as it's not clear on the paper, checked for Uppmax availability, reading on other papers and comparing the methods   | 8hrs | Done  |
-|  15th Nov | Group Meeting on disccussing about the work updates and work to do + Compulsory class    |  4hrs | Done  |
+|  15th Nov | Group Meeting on disccussing about the work updates and work to do + Compulsory class    |  4hrs | Assigned  |
