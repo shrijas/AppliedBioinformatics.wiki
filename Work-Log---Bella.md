@@ -1,8 +1,8 @@
 ### 15/11 - 2019
-
+Downloaded a genome in a bottle sample to uppmax.  Went to JC and had a group meeting. - ~5h
 
 ### 14/11 - 2019
-Read some papers, but did not do much do to not feeling well.
+Read some papers, but did not do much due to not feeling well.
 
 ### 13/11 - 2019
 Read about the pipeline, Sarek, that they use at NGI. Read the article about HISAT2 - 3h  
