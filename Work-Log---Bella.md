@@ -1,3 +1,6 @@
+### 18/11 -2019
+Read articles. We can not submit jobs on UPPMAX and are therefore limited in what we can do. - 5h
+
 ### 15/11 - 2019
 Downloaded a genome in a bottle sample to uppmax.  Went to JC and had a group meeting. - ~5h
 
