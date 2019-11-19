@@ -36,3 +36,16 @@
 * Discussion about the comments and suggestions the client made
 * Preparation of final version of project plan
 * Meeting with supervisor 
+
+## 15/11 - 2019
+* Meeting with group members
+* DNA data upload to Uppmax from the Genome in a Bottle dataset
+* Attempt to install VG in Uppmax
+* Mail Uppmax support in order to help with the installation of VG
+* Journal club
+
+## 19/11 - 2019
+* Meeting with group members
+* Meeting with Jan
+* Troubleshoot BWA pipeline 
+* Attempt to install VG in Uppmax  
