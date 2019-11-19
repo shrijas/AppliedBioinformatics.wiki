@@ -1,4 +1,7 @@
-### 18/11 -2019
+### 19/11 - 2019
+We are now able to run thing on uppmax. I have started to unpack the genome in a bottle sample. I tried to run the Sarek pipeline but it did not work, Niki is sending them an email to ask about that. Looked at dbSNP and dbVar to see if it is possible to download variants, will look more into that tomorrow. - ~5h
+
+### 18/11 - 2019
 Read articles. We can not submit jobs on UPPMAX and are therefore limited in what we can do. - 5h
 
 ### 15/11 - 2019
