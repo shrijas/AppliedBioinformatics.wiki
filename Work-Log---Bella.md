@@ -1,3 +1,6 @@
+### 20/11 -2019
+Wrote an email to the group to clarify what we all are doing. Realised that the downloaded reads was WXS data, not WGS, I downloaded therefore other samples from the genome in a bottle project that were WGS data. Downloaded a VCF-file from dbSNP common to be used in the graph construction. - ~4h
+
 ### 19/11 - 2019
 We are now able to run thing on uppmax. I have started to unpack the genome in a bottle sample. I tried to run the Sarek pipeline but it did not work, Niki is sending them an email to ask about that. Looked at dbSNP and dbVar to see if it is possible to download variants, will look more into that tomorrow. - ~5h
 
