@@ -10,3 +10,7 @@
 |  13th Nov | Reading more on HISAT2 paper, reading on singularity, searching for pipeline  | 8hrs  | Done  |
 |  14th Nov | Downloading the dataset, looking for suitable pipeline on HISAT2 as it's not clear on the paper, checked for Uppmax availability, reading on other papers and comparing the methods   | 8hrs | Done  |
 |  15th Nov | Group Meeting on disccussing about the work updates and work to do + Compulsory class    |  3hrs | Assigned  |
+|  18th Nov | Downloading the human ref genome and waiting for approval from uppmax (received at 17:00) | 4hrs | Done   |
+|  19th Nov | Studying for Journal Club and wasn't feeling well                       | -     | Done     |
+|  20th Nov | Studying for Journal Club and preparing with presentations              |  8hrs | Done     |
+|  21st Noc | Journal club presentation, Meeting with the clients and Running the software    | 8hrs     | Done |
