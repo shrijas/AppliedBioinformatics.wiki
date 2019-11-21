@@ -1,4 +1,9 @@
-### 20/11 -2019
+### 21/11 - 2019
+JC - ~3.5h  
+Meeting with the client and group meeting during lunch - 1.5h  
+Working with the Sarek pipeline (BWA-MEM) -  
+
+### 20/11 - 2019
 Wrote an email to the group to clarify what we all are doing. Realised that the downloaded reads was WXS data, not WGS, I downloaded therefore other samples from the genome in a bottle project that were WGS data. Downloaded a VCF-file from dbSNP common to be used in the graph construction. - ~4h
 
 ### 19/11 - 2019
