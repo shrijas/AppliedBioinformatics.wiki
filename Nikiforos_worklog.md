@@ -49,3 +49,12 @@
 * Meeting with Jan
 * Troubleshoot BWA pipeline 
 * Attempt to install VG in Uppmax  
+
+## 21/11 - 2019
+* Meeting with group members
+* Meeting with Adam Ameur & Johan Dahlberg 
+* Vg testing and troubleshooting 
+
+## 25/11 - 2019
+* Meeting with group members
+* Vg testing and troubleshooting 
