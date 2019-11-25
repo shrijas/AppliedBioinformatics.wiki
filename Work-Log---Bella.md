@@ -1,3 +1,11 @@
+### 25/11
+Group meeting - ~1h  
+Tried to run the "new" Sarek pipeline, it runs but I need data to test it on. Started to unpack the data that we got from Adam. - ~2h  
+Still feel at bit sick.
+
+### 22/11
+I was sick.
+
 ### 21/11 - 2019
 JC - ~3.5h  
 Meeting with the client and group meeting during lunch - 1.5h  
