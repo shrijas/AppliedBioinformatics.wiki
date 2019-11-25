@@ -1,7 +1,7 @@
 ### 25/11
 Group meeting - ~1h  
 Tried to run the "new" Sarek pipeline, it runs but I need data to test it on. Started to unpack the data that we got from Adam. - ~2h  
-Still feel at bit sick.
+Still feel a bit sick.
 
 ### 22/11
 I was sick.
