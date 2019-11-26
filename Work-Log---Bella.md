@@ -1,3 +1,8 @@
+### 26/11
+Meeting with Jan - ~0.5h  
+Testing Sarek, reading about the data and organizing the uppmax-folder - 1.5h  
+Other tasks (help with presentation) - 1h  
+
 ### 25/11
 Group meeting - ~1h  
 Tried to run the "new" Sarek pipeline, it runs but I need data to test it on. Started to unpack the data that we got from Adam. - ~2h  
