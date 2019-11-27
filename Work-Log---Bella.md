@@ -1,3 +1,7 @@
+### 27/11
+Work with Sarek - 0.5h  
+JC - 1h  
+
 ### 26/11
 Meeting with Jan - ~0.5h  
 Testing Sarek, reading about the data and organizing the uppmax-folder - 1.5h  
