@@ -1,5 +1,5 @@
 ### 27/11
-Work with Sarek - 0.5h  
+Work with Sarek - ~3.5h  
 JC - 1h  
 
 ### 26/11
