@@ -13,4 +13,8 @@
 |  18th Nov | Downloading the human ref genome and waiting for approval from uppmax (received at 17:00) | 4hrs | Done   |
 |  19th Nov | Studying for Journal Club and wasn't feeling well                       | -     | Done     |
 |  20th Nov | Studying for Journal Club and preparing with presentations              |  8hrs | Done     |
-|  21st Noc | Journal club presentation, Meeting with the clients and Running the software    | 8hrs     | Done |
+|  21st Nov | Journal club presentation, Meeting with the clients and Running the software    | 8hrs     | Done |
+|  22nd Nov | Starting to work with data by aligning the indexes to reference genome, doubtful with the run time as 2min 30 seconds, feels it's running too soon for a very large data                  | 5hrs  | Done     |
+|  25th Nov | Downloading the SNP indexes this time and work with reference genome to see if it works and it runs again with a run time of 2min 50 seconds, again too soon for large data. Will be working with client's data to see if it's the case with theirs too; group meeting held and discussed about presentation | 5hrs   | Done |
+|  26th Nov | Meeting with the Supervisor Jan, trying to understand the client's data, working with developing graph genome, also starting to prepare slides for presentation                         | 6hrs | Done   | 
+|  27th Nov | Discussion with the group on how to present the midpoint presentation, preparation of slides and re-running the programs because of errors throwing up                                  | 6hrs | Done   |
