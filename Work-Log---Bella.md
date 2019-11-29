@@ -1,3 +1,7 @@
+### 28/11
+Work with Sarek and BWA - 2h  
+Midpoint presentation - 4h
+
 ### 27/11
 Work with Sarek - ~3.5h  
 JC - 1h  
