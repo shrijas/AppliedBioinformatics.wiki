@@ -13,3 +13,12 @@ The first _.fa_ file explains the reference genome that we provide as input and 
 
 ### Extracting splice sites from a GTF annotation file:
 
+## BWA-MEM
+### Sarek
+I have tried using Sarek. I do not get it to work and I think a part of the problem is that I do not really understand how pipelines are builed and how singularity work. I might try to email them and ask for help.
+
+### BWA-MEM
+When I try to use BWA-MEM as it is, it cannot find the index-files, even though I have made them. As I understand, bwa-index only creates five of the six index-files needed. The last file you have to download?...
+
+### Bwa.kit
+This is collection of scripts to use for human read-mapping. I will try to use this. 
