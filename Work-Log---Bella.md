@@ -1,3 +1,10 @@
+### 2/12
+JC - 3h  
+Discussed the progress with Shrija - 0.5h
+
+### 29/11
+JC (also worked a bit with BWA) - 6h
+
 ### 28/11
 Work with Sarek and BWA - 2h  
 Midpoint presentation - 4h
