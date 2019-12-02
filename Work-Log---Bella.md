@@ -1,6 +1,8 @@
 ### 2/12
 JC - 3h  
 Discussed the progress with Shrija - 0.5h
+BWA (wrote a bit about what I have done in the wiki under methods) - 1h  
+Started writing on the final report in the drive - 2h  
 
 ### 29/11
 JC (also worked a bit with BWA) - 6h
