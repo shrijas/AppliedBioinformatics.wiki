@@ -18,3 +18,7 @@
 |  25th Nov | Downloading the SNP indexes this time and work with reference genome to see if it works and it runs again with a run time of 2min 50 seconds, again too soon for large data. Will be working with client's data to see if it's the case with theirs too; group meeting held and discussed about presentation | 5hrs   | Done |
 |  26th Nov | Meeting with the Supervisor Jan, trying to understand the client's data, working with developing graph genome, also starting to prepare slides for presentation                         | 6hrs | Done   | 
 |  27th Nov | Discussion with the group on how to present the midpoint presentation, preparation of slides and re-running the programs because of errors throwing up                                  | 6hrs | Done   |
+|  28th Nov | Midpoint Presentation preparation and Presenting                         | 8hrs | Done   |
+|  2nd Dec  | Ran the HISAT2 and worked successfully for 9hr 30min and then it crashed | 3hrs | Done   |
+|  3rd Dec  | Meeting with the project coordinator Jan and the Project Client Adam and Johan and discussing the problems that we had encountered while aligning the graphs after building them successfully; also had group meeting | 5hrs | Done |
+|  4th Dec  | Taking up the work for BWA from Bella since she isn't well and making changes in HISAT2 alignment in such a way that the SAM output converts to BAM in order to reduce the size of the SAM file it takes(takes around 100s of GB without converting it to BAM and hence HISAT2 throwing up an error on memory space)             | 8hrs  | Done  |
