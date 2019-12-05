@@ -22,3 +22,4 @@
 |  2nd Dec  | Ran the HISAT2 and worked successfully for 9hr 30min and then it crashed | 3hrs | Done   |
 |  3rd Dec  | Meeting with the project coordinator Jan and the Project Client Adam and Johan and discussing the problems that we had encountered while aligning the graphs after building them successfully; also had group meeting | 5hrs | Done |
 |  4th Dec  | Taking up the work for BWA from Bella since she isn't well and making changes in HISAT2 alignment in such a way that the SAM output converts to BAM in order to reduce the size of the SAM file it takes(takes around 100s of GB without converting it to BAM and hence HISAT2 throwing up an error on memory space)             | 8hrs  | Done  |
+|  5th Dec  | Made changes last night with Hisat2 program and it has been running now(16hrs over and still running), met with Nikiforos, discussed about the project status and Bella's abscense. Uppmax not working | 4hrs | In progress  |
