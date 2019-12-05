@@ -1,48 +1,48 @@
 ## 4/11 - 2019
-* Lecture Applied Bioinformatics -- Introduction to the course 
-* Meet and greet with group members and initial discussion about the project 
-* Mail to Adam and Johan   
+* Lecture Applied Bioinformatics -- Introduction to the course --2h
+* Meet and greet with group members and initial discussion about the project --1h
+* Mail to Adam and Johan -- 5min
 
 ## 5/11 - 2019
-* Article reading "Goodbye reference, hello genome graphs" 
+* Article reading "Goodbye reference, hello genome graphs" --1h
 
 ## 6/11 - 2019
-* First meeting with Johan about the project
-* Meeting with group members -- Start on the project plan
-* Lecture Applied Bioinformatics
+* First meeting with Johan about the project --30min
+* Meeting with group members -- Start on the project plan --2min
+* Lecture Applied Bioinformatics --2h
 
 ## 7/11 - 2019
-* Start writing worklog
-* Mail jan and set up a meeting
-* Work on the project plan
-* Write Abstract ans Background section of the project plan
+* Start writing worklog --20 min
+* Mail jan and set up a meeting --10min
+* Work on the project plan --2h
+* Write Abstract ans Background section of the project plan --3h
 
 ## 8/11 - 2019
-* Meeting with group members
-* Final touches and corrections on project plan
-* Feedback on other project plans
+* Meeting with group members --2h
+* Final touches and corrections on project plan --30min
+* Feedback on other project plans --30min
 
 ## 11/11 - 2019
-* Meeting with group members
-* Preparation of project presentation 
-* Project Presentation
-* Preparing questions for meeting with client
-* Login in Uppmax and creation of group directory
-* Discussion about next steps 
+* Meeting with group members --2h
+* Preparation of project presentation --20min
+* Project Presentation --20min
+* Preparing questions for meeting with client --10min
+* Login in Uppmax and creation of group directory -- 5min
+* Discussion about next steps --20min
 
 ## 12/11 - 2019
-* Meeting with Adam Ameur & Johan Dahlberg 
-* Meeting with group members
-* Discussion about the comments and suggestions the client made
-* Preparation of final version of project plan
-* Meeting with supervisor 
+* Meeting with Adam Ameur & Johan Dahlberg --20min
+* Meeting with group members --1h
+* Discussion about the comments and suggestions the client made --20min
+* Preparation of final version of project plan --30min
+* Meeting with supervisor --10min
 
 ## 15/11 - 2019
-* Meeting with group members
-* DNA data upload to Uppmax from the Genome in a Bottle dataset
-* Attempt to install VG in Uppmax
-* Mail Uppmax support in order to help with the installation of VG
-* Journal club
+* Meeting with group members --1h
+* DNA data upload to Uppmax from the Genome in a Bottle dataset --1h
+* Attempt to install VG in Uppmax --1h
+* Mail Uppmax support in order to help with the installation of VG --15min
+* Journal club --2h
 
 ## 19/11 - 2019
 * Meeting with group members
