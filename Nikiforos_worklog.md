@@ -64,3 +64,7 @@
 * Meeting with Jan --15min
 * Meeting with Adam Ameur & Johan Dahlberg --20min
 * Vg testing -- Graph Construction --1h
+
+## 05/12 - 2019
+* Meeting with group members --2h
+* Working with vg --2h
