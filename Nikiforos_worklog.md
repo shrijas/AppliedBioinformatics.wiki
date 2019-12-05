@@ -8,7 +8,7 @@
 
 ## 6/11 - 2019
 * First meeting with Johan about the project --30min
-* Meeting with group members -- Start on the project plan --2min
+* Meeting with group members -- Start on the project plan --2h
 * Lecture Applied Bioinformatics --2h
 
 ## 7/11 - 2019
@@ -45,16 +45,22 @@
 * Journal club --2h
 
 ## 19/11 - 2019
-* Meeting with group members
-* Meeting with Jan
-* Troubleshoot BWA pipeline 
-* Attempt to install VG in Uppmax  
+* Meeting with group members --1h
+* Meeting with Jan --15min
+* Troubleshoot BWA pipeline --1h
+* Attempt to install VG in Uppmax  --30min
 
 ## 21/11 - 2019
-* Meeting with group members
-* Meeting with Adam Ameur & Johan Dahlberg 
-* Vg testing and troubleshooting 
+* Meeting with group members --1h
+* Meeting with Adam Ameur & Johan Dahlberg --20min
+* Vg testing and troubleshooting --1h
 
 ## 25/11 - 2019
-* Meeting with group members
-* Vg testing and troubleshooting 
+* Meeting with group members --1h
+* Vg testing and troubleshooting --1h
+
+## 03/12 - 2019
+* Meeting with group members --1h
+* Meeting with Jan --15min
+* Meeting with Adam Ameur & Johan Dahlberg --20min
+* Vg testing -- Graph Construction --1h
