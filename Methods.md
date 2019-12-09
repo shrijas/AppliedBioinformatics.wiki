@@ -32,7 +32,9 @@ It took around two days to run only one individual sample's alignment. It was no
 I have tried using Sarek. I do not get it to work and I think a part of the problem is that I do not understand how pipelines are built and how singularity work. I might try to email them and ask for help.
 
 ### BWA-MEM
-When I try to use BWA-MEM as it is, it cannot find the index-files, even though I have made them. As I understand, bwa-index only creates five of the six index-files needed. The last file you have to download?...
+When I try to use BWA-MEM as it is, it cannot find the index-files, even though I have made them. As I understand, bwa-index only creates five of the six index-files needed. The last file you have to download?...  
+
+Another problem using BWA-MEM is that most follow the GATK Best Practices workflows, but the site which entails this workflow is under construction. It is therefore a bit difficult to get information about this workflow.
 
 ### Bwa.kit
 This is the collection of scripts to use for human read-mapping. I will try to use this. 
