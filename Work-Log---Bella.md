@@ -1,6 +1,6 @@
 ### 6/12
-JC - 1,5h  
-Discussion with group - 0,5h
+JC - 1.5h  
+Discussion with group - 0.5h
 
 ### 3-5/12
 Sick
