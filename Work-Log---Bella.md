@@ -1,3 +1,6 @@
+### 9/12
+Literature work (a plan for the literature comparison is in the drive) - 4h
+
 ### 6/12
 JC - 1.5h  
 Discussion with group - 0.5h
