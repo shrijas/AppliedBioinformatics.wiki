@@ -1,3 +1,7 @@
+### 10/12
+Client meeting - 40 min  
+Group "meeting" + discussion with Jan - 1,5 h  
+
 ### 9/12
 Literature work (a plan for the literature comparison is in the drive) - 4h
 
