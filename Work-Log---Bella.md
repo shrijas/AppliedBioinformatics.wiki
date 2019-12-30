@@ -1,3 +1,14 @@
+### 13/12
+Journal club - 2.5h  
+Meeting - 0.5h  
+Reading articles - 1h  
+
+### 12/12
+Read articles - 5h
+
+### 11/12
+Popular science presentation - 3h  
+
 ### 10/12
 Client meeting - 40 min  
 Group "meeting" + discussion with Jan - 1,5 h  
