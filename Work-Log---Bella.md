@@ -1,3 +1,6 @@
+### 3/1
+Reading articles and writing about the programs and the comparisons done in the different articles - 4h
+
 ### 2/1
 Reading articles - 3h
 
