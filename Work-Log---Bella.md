@@ -1,3 +1,6 @@
+### 2/1
+Reading articles - 3h
+
 ### 13/12
 Journal club - 2.5h  
 Meeting - 0.5h  
