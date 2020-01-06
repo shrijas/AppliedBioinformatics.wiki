@@ -1,5 +1,5 @@
 ### 6/1
-Writing summary of tests - 1h  
+Writing summary of tests - 3h  
 
 ### 5/1
 Reading articles - 3h
