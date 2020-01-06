@@ -1,3 +1,9 @@
+### 6/1
+Writing summary of tests - 1h  
+
+### 5/1
+Reading articles - 3h
+
 ### 3/1
 Reading articles and writing about the programs and the comparisons done in the different articles - 4h
 
