@@ -1,5 +1,10 @@
+### 7/1
+Reading articles - 2 h  
+Meeting with Jan - 20 min
+
 ### 6/1
 Writing summary of tests - 3h  
+Reading articles - 1h
 
 ### 5/1
 Reading articles - 3h
