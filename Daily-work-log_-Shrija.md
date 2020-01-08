@@ -24,3 +24,10 @@
 |  4th Dec  | Taking up the work for BWA from Bella since she isn't well and making changes in HISAT2 alignment in such a way that the SAM output converts to BAM in order to reduce the size of the SAM file it takes(takes around 100s of GB without converting it to BAM and hence HISAT2 throwing up an error on memory space)             | 8hrs  | Done  |
 |  5th Dec  | Made changes last night with Hisat2 program and it has been running now(16hrs over and still running), met with Nikiforos, discussed the project status and Bella's absence. Uppmax not working | 4hrs | In progress  |
 |  8th Dec | Tried to check if the program finished running, result completed after 2 days, running the next files required for variant calling   | 10mins | Done  |
+|  9th Dec | Working on associating the VCF files to the alignment result  | 3hrs | Done | 
+|  11th Dec | Meeting with Jan and finalized that me and Nikiforos would be working with the project instead. Met with Johan and Adam, need to make changes to the data itself. The reference genome used should be different from the original file. So HISAT2 has to re-run now, started working on popular science presentation | 6hrs | Done |
+|  12th Dec | Creating presentations and working for popular science presentation | 6hrs | Done |
+|  13th Dec | Preparation of popular science presentation and presenting it, Meeting with Jan | 8hrs | Done |
+|  14th Dec | Made changes to the reference genome file, made changes to the script for working with SNPs, writing report | 6hrs | Done  |
+|  17th Dec | Tried to build HISAT2 using the SNPs, it threw errors, making changes to re-run, writing report  | 5hrs | Done |
+|  18th Dec | HISAT2 ran and threw error, trying to figure it out because of a very peculiar error | 4hrs | Done |
