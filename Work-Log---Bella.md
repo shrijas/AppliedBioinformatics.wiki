@@ -1,3 +1,6 @@
+### 9/1
+Writing report - 6h
+
 ### 8/1
 Reading articles (last ones) - 3.5h 
 
