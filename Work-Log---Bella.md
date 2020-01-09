@@ -1,5 +1,8 @@
+### 8/1
+Reading articles (last ones) - 3.5h 
+
 ### 7/1
-Reading articles - 2 h  
+Reading articles - 2h  
 Meeting with Jan - 20 min
 
 ### 6/1
