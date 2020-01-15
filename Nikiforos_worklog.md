@@ -106,3 +106,86 @@
 ## 13/12 - 2019
 * Meeting with Jan --30 min
 
+## 16/12 - 2019
+* Mail to Adam and Johan about the new reference genome we will be working on -- 10 min
+* Trying to construct the graph for vg toolkit -- 2h
+
+## 17/12 - 2019
+* Vg construct completed successfully -- 1h
+* Reading about vg index --2 h
+
+## 18/12 - 2019 
+* Trying to run vg index commands -- 2h
+
+## 19/12 - 2019 
+* Trying to run vg index commands -- 2h
+
+## 20/12 - 2019 
+* Vg xg index completed successfully --2h
+* Skype meeting with group members
+
+## 21/12 - 2019
+* Attempt to run vg map -- Failed --2h
+* Trying to run vg gcsa index commands --Prune and index - Failed --1h
+* BWA indexing --Successful --1h
+
+## 22/12 - 2019
+* Trying to run vg gcsa index commands --Prune and index - Failed --1h
+* BWA mapping -- Failed -- 1h
+
+## 24/12 - 2019
+* Trying to run vg gcsa index commands --1h
+* BWA mapping -- Failed -- 1h
+* Reading on how to make BWA run more efficiently --2h
+
+## 27/12 - 2019
+* Trying to run vg gcsa index commands -- Only pruning first -- Failed --1h
+* Reading about vg toolkit and how to deal with human genomes containing complex variation information -- 2h
+
+## 28/12 - 2019
+* Trying to run vg gcsa index commands -- Node fail -- Failed --1h
+* BWA mapping -- TIMEOUT -- 1h
+
+## 02/01 - 2020
+* Trying to run vg index command -- xg and gcsa format together, along with a kmer option--2h
+
+## 03/01 - 2020
+* BWA mapping attempt -- CANCELLED-- 1h
+
+## 05/01 - 2020
+* Reading how to produce a bam output instead of sam in BWA
+* Preparing literature for final report
+
+## 06/01 - 2020
+* Skype meeting with group members --1h
+
+## 07/01 - 2020
+* Writing final report-- vg part -- 3h
+* Vg gcsa script resubmitted 
+* Skype meeting with group members --1h
+
+## 08/01 - 2020
+* Writing final report-- vg part -- 3h
+* Skype meeting with group member
+
+## 09/01 - 2020
+* Writing final report -- BWA part -- 2h
+* Skype meeting with group member -- 1h
+* New script for BWA mapping -- 1h
+* New script for vg gcsa index -- 1h
+
+## 10/01 - 2020
+* Skype meeting with group member -- 2h
+* Writing final report -- Discussion part, Most of the results part -- 2h
+* Reading and editing final report -- 3h
+* Submitting final report
+* Trying to run vg gcsa index commands -- Failed --1h
+
+## 12/01 - 2020
+* New script for vg gcsa index -- 1h
+
+## 15/01 - 2020
+* Writing personal report for what i did during the course -- 6h
+
+
+
