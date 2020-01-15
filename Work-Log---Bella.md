@@ -1,3 +1,12 @@
+### 15/1
+Revised report - 
+
+### 14/1
+Wrote feedback - 3h
+
+### 13/1
+Took a day off.
+
 ### 10/1
 Writing report - 10h
 
