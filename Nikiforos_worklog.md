@@ -54,6 +54,7 @@
 * Meeting with group members --1h
 * Meeting with Adam Ameur & Johan Dahlberg --20min
 * Vg testing and troubleshooting --1h
+* Journal club --2h
 
 ## 25/11 - 2019
 * Meeting with group members --1h
@@ -63,8 +64,45 @@
 * Meeting with group members --1h
 * Meeting with Jan --15min
 * Meeting with Adam Ameur & Johan Dahlberg --20min
-* Vg testing -- Graph Construction --1h
+* Vg testing -- Graph Construction -- Failed --1h
+* Post about vg error in Biostars
 
 ## 05/12 - 2019
 * Meeting with group members --2h
-* Working with vg --2h
+* Working with vg-- Graph Construction -- Failed --2h
+* Start learning more about Sarek pipeline and BWA in general -- 3h
+
+## 06/12 - 2019
+* Journal Club -- 2h
+* Meeting with group members -- 1h
+* Discussion about BWA and how we will proceed -- 30 min
+
+## 07/12 - 2019
+* Reading about vg -- 2h
+* Trying to figure out the vg error -- 1h
+* Progress with the error. I know what causes the problem -- 1h
+
+## 09/12 - 2019
+* Meeting with group members --2h
+* Discussion about HISAT2 completed initial result -- 30 min
+* Discussion about vg error and how to proceed -- 30 min
+* Discussion about Popular science presentation -- 10 min
+
+## 10/12 - 2019
+* Meeting with group members --2h
+* Meeting with Adam Ameur & Johan Dahlberg --20min
+* Meeting with jan --20min
+* Preparation of the Popular science presentation --2h
+* Troubleshooting vg -- 2h
+
+## 11/12 - 2019
+* Popular science presentation --2h
+* Meeting with group members --1h
+* Discussing about project progress and how we will proceed during the holidays -- 30 min
+
+## 12/12 - 2019
+* Vg troubleshooting 
+
+## 13/12 - 2019
+* Meeting with Jan --30 min
+
