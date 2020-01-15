@@ -91,7 +91,7 @@
 ## 10/12 - 2019
 * Meeting with group members --2h
 * Meeting with Adam Ameur & Johan Dahlberg --20min
-* Meeting with jan --20min
+* Meeting with Jan --20min
 * Preparation of the Popular science presentation --2h
 * Troubleshooting vg -- 2h
 
