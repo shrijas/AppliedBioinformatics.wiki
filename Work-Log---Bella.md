@@ -1,5 +1,9 @@
+### 16/1
+Revised report - 6h
+Planed presentation - 2h
+
 ### 15/1
-Revised report - 
+Revised report - 4-6h
 
 ### 14/1
 Wrote feedback - 3h
