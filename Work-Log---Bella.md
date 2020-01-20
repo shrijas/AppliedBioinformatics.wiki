@@ -1,3 +1,6 @@
+### 17/1
+Presentations - 6h
+
 ### 16/1
 Revised report - 6h
 Planed presentation - 2h
